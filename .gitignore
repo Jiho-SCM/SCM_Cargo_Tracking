@@ -1,0 +1,31 @@
+# 비밀 정보
+.env
+
+# 실제 회사 데이터 (이 폴더에 두면 업로드되지 않음)
+data_real/
+
+# 사내 메일·원본 문서
+*.msg
+*.eml
+
+# 실제 업무 엑셀 (가상 데이터는 sample_data/에 두기)
+*.xlsx
+*.xlsm
+!sample_data/*.xlsx
+!sample_data/*.xlsm
+
+# Excel 임시 파일
+~$*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# 자동화 실행 중 생기는 파일
+*.log
+*.lock
+자동화_백업/
+자동화_로그/
+처리기록_*.json
